@@ -3,8 +3,8 @@ import { Rocket, Shield, BarChart3 } from 'lucide-react';
 
 export default function Navigation() {
   return (
-    <header className="sticky top-0 z-30 backdrop-blur supports-[backdrop-filter]:bg-[#0F1422]/60 bg-[#0F1422]/80 border-b border-[#1C2433]">
-      <nav className="mx-auto max-w-7xl px-6 py-4 flex items-center justify-between">
+    <header className="sticky top-0 z-30 backdrop-blur supports-[backdrop-filter]:bg-[#0F1422]/60 bg-[#0F1422]/80 border-b border-[#1C2433]" role="banner">
+      <nav className="mx-auto max-w-7xl px-6 py-4 flex items-center justify-between" aria-label="Primary">
         <div className="flex items-center gap-3">
           <div className="h-9 w-9 rounded-lg bg-gradient-to-br from-[#2FD6E3]/20 to-[#8A7BFF]/20 border border-[#1C2433] grid place-items-center">
             <Rocket className="h-5 w-5 text-[#E6EDF6]" />

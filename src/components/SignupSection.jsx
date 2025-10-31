@@ -10,7 +10,7 @@ export default function SignupSection() {
               <h4 className="text-[#E6EDF6] text-2xl font-semibold tracking-tight">Request early access</h4>
               <p className="mt-2 text-[#A1AEBD]">We're opening a small intake for credible partners. Share a contact and we'll reach out with next steps.</p>
             </div>
-            <form className="grid grid-cols-1 sm:grid-cols-[1fr_auto] gap-3" onSubmit={(e) => e.preventDefault()}>
+            <form className="grid grid-cols-1 sm:grid-cols-[1fr_auto] gap-3" onSubmit={(e) => e.preventDefault()} aria-label="Signup form">
               <label className="sr-only" htmlFor="email">Work email</label>
               <input id="email" type="email" required placeholder="Work email"
                 className="h-11 w-full rounded-full border border-[#1C2433] bg-[#0F1422] px-4 text-sm text-[#E6EDF6] placeholder-[#6B7A90] focus:outline-none focus:ring-2 focus:ring-[#2FD6E3]" />

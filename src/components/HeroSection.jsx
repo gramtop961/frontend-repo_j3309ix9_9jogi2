@@ -9,7 +9,7 @@ export default function HeroSection() {
         <Spline scene="https://prod.spline.design/Gt5HUob8aGDxOUep/scene.splinecode" style={{ width: '100%', height: '100%' }} />
       </div>
       <div className="relative mx-auto max-w-7xl px-6" style={{ minHeight: '78vh' }}>
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#0B0F1A]/40 via-[#0B0F1A]/60 to-[#0B0F1A]" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#0B0F1A]/40 via-[#0B0F1A]/60 to-[#0B0F1A]" aria-hidden="true" />
         <div className="relative z-10 flex min-h-[78vh] items-center">
           <div className="max-w-2xl">
             <div className="inline-flex items-center gap-2 rounded-full border border-[#1C2433] bg-[#0F1422]/70 px-3 py-1 text-[11px] font-mono text-[#A1AEBD]">
